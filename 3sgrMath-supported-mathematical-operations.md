@@ -14,7 +14,7 @@
 * "=<,<="	less or equeal
 * "=>,>="	more or equal
 ### Keywords
-Count(\<xpath\>) - returns number of nodes that match the "Select" Statement on the current Object node.
+* Count(\<xpath\>) - returns number of nodes that match the "Select" Statement on the current Object node.
 Optionally, you can choose to search the entire batch.
 * sin(\<value_or_function\>)
 * cos(\<value_or_function\>)
