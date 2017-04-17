@@ -1,4 +1,4 @@
-## Supported Functions
+## Datacap
 ### Count
 Format: ProcessFormula("\<some_expression\> <b>Count(</b>\<xPath\><b>)</b>") <br/>
 Parameters: String variable formatted in accordance with [xPath](https://en.wikipedia.org/wiki/XPath) rules.
@@ -10,3 +10,5 @@ Counts elements of the runtime DCO. Use following \<xPath\> parameter for:
 * "//B/D/P/V[@n='TYPE' and text()='Main_Page']" - Counts all pages in Batch of type Main_Page
 * "//B/D/P/V[@n='STATUS' and text()='1']" - Counts all pages in Batch with Status 1
 * "//B/D/P[V[@n='STATUS' and text()='1'] and V[@n='TYPE' and text() ='Main_Page']]" - Counts all pages in Batch of type Main_Page and status 1
+## Algebra
+## Trigonometry
