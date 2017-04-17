@@ -6,7 +6,13 @@ You are free to download, use or modify the code, but please keep the reference 
 
 # 3sgrMath - Datacap mathematical formula processor
 The purpose of this project is to provide rich and easy access to mathematical operations using ©IBM Datacap custom library.
-It is expected that functionality is going to be growing. Please provide valuable feedback to ensure that features that are really needed will be implemented.
+
+
+# DC UnitTest
+The purpose of this project is to provide sample/template for creating a unit-test project to test Datacap custom libraries outside of © IBM Datacap Environment. Once project is set up you can run unit tests on your Custom Actions Library.
+
+# Feedback 
+It is expected that set of features is going to be constantly changing. Please provide your valuable feedback and/or request new features.
 You can do so [here](https://github.com/3sgr/DatacapOS/wiki/Suggestions-and-feedback)
 
 Thank you!
