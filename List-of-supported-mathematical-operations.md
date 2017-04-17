@@ -13,5 +13,3 @@
 * ">" more then(strictly)
 * "=<,<="	less or equeal
 * "=>,>="	more or equal
-
-Take me [Home](https://github.com/3sgr/DatacapOS/wiki)
