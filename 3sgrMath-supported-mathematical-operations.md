@@ -1,10 +1,10 @@
-### Supported Data types:
+### Data types
 * Integer
 * Float
 * Date
 * DateTime
 * String
-### Supported Operations:
+### Operations
 * "+" addition
 * "-" subtraction
 * "*" multiplication
@@ -13,7 +13,7 @@
 * ">" more then(strictly)
 * "=<,<="	less or equeal
 * "=>,>="	more or equal
-### Supported Keywords
+### Keywords
 Count(\<xpath\>) - returns number of nodes that match the "Select" Statement on the current Object node.
 Optionally, you can choose to search the entire batch.
 sin(\<value_or_function\>)
