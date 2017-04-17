@@ -1,6 +1,6 @@
 # [Home](https://github.com/AlexeyGorbunov/DatacapOS/wiki)
 # [3sgrMath](https://github.com/3sgr/DatacapOS/wiki/3sgrMath)
-## [Supported Operations](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations)
+## [Overview](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-Data-Types-And-Functions)
 ### [Data types](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations#supported-data-types)
 ### [Operations](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations#supported-operations)
 ### [Keywords](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations#supported-keywords)
