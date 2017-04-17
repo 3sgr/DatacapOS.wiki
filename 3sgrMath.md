@@ -5,7 +5,9 @@ This library is designed to provide rich support for complex computations and lo
 ## Structure
 It consists of several independent modules:
 ### Custom Actions
-This module has implementation of all "Datacap-specific" functions. At the moment the only function available for execution is <b>ProcessFormula(\<formula\>)</b>, where \<formula\> is an expression that is very similar to Algebraic equation in a form of <b> A = B + C </b> with a few exceptions.
+This module has consists of two parts:
+* Code required by Datacap to comply with Custom Action format.At the moment the only entry point function available for execution in rules is <b>ProcessFormula(\<formula\>)</b>, where \<formula\> is an expression that is very similar to Algebraic equation in a form of <b> A = B + C </b> with a few exceptions.
+* Implementation of all "Datacap-specific" delegates. Formula may contain specific keywords that can be also incorporated in the formula. Consider the following formula: <b>@B.TotalPages=Count("//B/D/P")</b> Read more [here](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations#keywords)
 ### Formula Processor
 This module is an abstract formula processor. It parses the right side of equation (that might be just a single function) in attempt to resolve it to a single value. This value will always be returned as String (due to the nature of software), but can be one of the [data types](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations#supported-data-types) currently supported.
 ### Functions
