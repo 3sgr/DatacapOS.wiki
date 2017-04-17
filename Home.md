@@ -5,7 +5,7 @@ In DatacapOS, OS stands for Open Source ;)
 You are free to download, use or modify the code, but please keep the reference to the original author.
 
 # 3sgrMath - Datacap mathematical formula processor
-The purpose of this project is to provide rich and easy access to mathematical operations using ©IBM Datacap custom library.
+The purpose of this project is to provide rich and easy access to mathematical operations by implementing ©IBM Datacap Custom Actions Library.
 Learn more [here](https://github.com/3sgr/DatacapOS/wiki/3sgrMath#3sgrmath)
 
 
