@@ -14,8 +14,10 @@
 * "=<,<="	less or equeal
 * "=>,>="	more or equal
 ### Keywords
+#### Datacap
 * Count(\<xpath\>) - returns number of nodes that match the "Select" Statement on the current Object node.
 Optionally, you can choose to search the entire batch.
+#### Pure Math
 * sin(\<value_or_function\>)
 * cos(\<value_or_function\>)
 * abs(\<value_or_function\>)
