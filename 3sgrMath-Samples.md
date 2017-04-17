@@ -1,6 +1,6 @@
 ## Supported Functions
 ### Count
-Format: ProcessFormula("\<some_expressiong\> <b>Count(</b>\<xPath\><b>)</b>") <br/>
+Format: ProcessFormula("\<some_expression\> <b>Count(</b>\<xPath\><b>)</b>") <br/>
 Sample: ProcessFormula("@B.TotalPages = Count("//B/D/P")") <br/>
 Counts elements of the runtime DCO. Use following \<xPath\> parameter for:
 * ".//P"- Counts all pages in Batch (All levels) 
