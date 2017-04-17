@@ -5,4 +5,5 @@
 ### [Operations](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations#supported-operations)
 ### [Keywords](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations#supported-keywords)
 ### [Customization](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-supported-mathematical-operations#customization)
+## [Samples](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-Samples)
 # [DC UnitTesting](https://github.com/3sgr/DatacapOS/wiki/3sgrMath/DCUnitTest)
