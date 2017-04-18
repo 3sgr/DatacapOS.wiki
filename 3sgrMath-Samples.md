@@ -1,9 +1,7 @@
 ## Datacap
-<br/>
 Please review the following xPath articles before using proceeding with this section:
 See [this](https://www.w3schools.com/xml/xpath_intro.asp) link for xPath intro. <br/>
 and [this](http://stackoverflow.com/questions/7979705/how-to-use-sum-function-in-xpath) example for more details on how to use it. And with this link you can find overall [xPath](https://en.wikipedia.org/wiki/XPath) rules.
-<br/>
 ### Count
 Format: __ProcessFormula("\<_some_expression_\> <b>Count(</b>\<_xPath_\><b>)</b>") <br/>
 Parameters: String variable formatted in accordance with xPath specification.
