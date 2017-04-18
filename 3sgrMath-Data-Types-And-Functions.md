@@ -11,8 +11,9 @@
 * "/" division 
 * "<" less then (strictly)
 * ">" more then(strictly)
-* "=<,<="	less or equeal
-* "=>,>="	more or equal
+* "=<,<=" less or equeal
+* "=>,>=" more or equal
+* "<>" not equal
 ### Keywords
 #### Datacap
 * xPath  
