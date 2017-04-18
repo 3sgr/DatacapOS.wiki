@@ -5,7 +5,7 @@ _**Note:**_ Operations below are only performed with page (aka batch) xml and ex
 ### Count
 Format: __ProcessFormula("\<_some_expression_\> **Count(</b>\<_xPath_\>)</**b>") <br/>
 Parameters: String variable formatted in accordance with xPath specification.
-Sample: ProcessFormula("<b>@B.TotalPages = Count("//B/D/P")</b>") <br/>
+Sample: ProcessFormula("**@B.TotalPages = Count("//B/D/P")**") <br/>
 Counts elements of the runtime DCO. Use following \<xPath\> **Count**() parameters:
 * "*//P"- Counts all pages in Batch (All levels) 
 * "//B/D/P" - Counts all pages in Batch (within documents)
@@ -16,7 +16,7 @@ Counts elements of the runtime DCO. Use following \<xPath\> **Count**() paramete
 Format: __ProcessFormula("\<_some_expression_\> <b>Sum(</b>\<_xPath_\><b>)</b>") <br/>
 Parameters: String variable formatted in accordance with xPath specification.
 Sample: ProcessFormula("<b>@B.BatchStatus = sum(//B/D/P/V[@n='STATUS']/text())</b>") <br/>
-Use following \<xPath\> <b>Sum()<b/> parameters: 
+Use following \<xPath\> **Sum()** parameters: 
 * "//B/D/P/V[@n='STATUS']/text()" - Quick Validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level, ignoring batch level pages.
 * "*//V[@n='STATUS']/text()" - Sum all statuses of all nodes in the batch
 * 
