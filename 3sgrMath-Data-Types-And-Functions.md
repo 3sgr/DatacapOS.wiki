@@ -16,9 +16,9 @@
 ### Keywords
 #### Datacap
 * xPath
-* * Count(\<xpath\>) - returns number of nodes that match the "Select" Statement on the current Object node.
+ * Count(\<xpath\>) - returns number of nodes that match the "Select" Statement on the current Object node.
 Optionally, you can choose to search the entire batch.
-* * Sum(\<xpath\>) - returns sum of values according to xPath standard. Please search for more [samples](http://stackoverflow.com/questions/7979705/how-to-use-sum-function-in-xpath).
+ * Sum(\<xpath\>) - returns sum of values according to xPath standard. Please search for more [samples](http://stackoverflow.com/questions/7979705/how-to-use-sum-function-in-xpath).
 
 #### Pure Math
 * sin(\<value_or_function\>)
