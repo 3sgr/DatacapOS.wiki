@@ -14,7 +14,8 @@ Counts elements of the runtime DCO. Use following \<xPath\> parameter for:
 ### Sum
 Format: __ProcessFormula("\<_some_expression_\> <b>Sum(</b>\<_xPath_\><b>)</b>") <br/>
 Parameters: String variable formatted in accordance with xPath specification.
-Sample: ProcessFormula("<b>0< Sum("")</b>") <br/>
+Sample: ProcessFormula("<b>0 \< sum(//B/D/P/V[@n='STATUS']/text())</b>") <br/>
+This sample provides a quick Validation Test (Sump of all statuses equals 0) for all pages on the document level, ignoring batch level pages)
 
 ## Algebra
 ## Trigonometry
