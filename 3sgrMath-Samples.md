@@ -22,13 +22,13 @@ Counts elements of the runtime DCO. Use following \<xPath\> **Count**() paramete
 ```
 ProcessFormula("<some_expression> Sum(<xPath>)") <br/>
 Sample:
-ProcessFormula("@B.BatchStatus = sum(//B/D/P/V[@n='STATUS']/text())")
+ProcessFormula("0 == sum(//B/D/P/V[@n='STATUS']/text())")
 ```
 Parameters: String variable formatted in accordance with xPath specification. <br/>
 
 | Sum Parameter  | Description |
 | ---------------- | ---------------- |
-| //B/D/P/V[@n='STATUS']/text()  | Quick Validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level, ignoring batch level pages.  |
+| //B/D/P/V[@n='STATUS']/text()  | Can be used as quick validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level(ignoring batch level pages).  |
 | *//V[@n='STATUS']/text()  | Sum all statuses of all nodes in a batch  | 
 
 ## Algebra
