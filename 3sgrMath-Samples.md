@@ -27,9 +27,11 @@ Sample:
 ProcessFormula("@B.BatchStatus = sum(//B/D/P/V[@n='STATUS']/text())")
 ```
 Parameters: String variable formatted in accordance with xPath specification. <br/>
-Use following \<xPath\> **Sum()** parameters: 
-* "//B/D/P/V[@n='STATUS']/text()" - Quick Validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level, ignoring batch level pages.
-* "*//V[@n='STATUS']/text()" - Sum all statuses of all nodes in the batch
-* 
+
+| Sum Parameter  | Description |
+| ---------------- | ---------------- |
+| //B/D/P/V[@n='STATUS']/text()  | Quick Validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level, ignoring batch level pages.  |
+| *//V[@n='STATUS']/text()  | Sum all statuses of all nodes in the batch  | 
+
 ## Algebra
 ## Trigonometry
