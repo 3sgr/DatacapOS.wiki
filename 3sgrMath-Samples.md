@@ -31,7 +31,7 @@ Parameters: String variable formatted in accordance with xPath specification. <b
 | Sum Parameter  | Description |
 | ---------------- | ---------------- |
 | //B/D/P/V[@n='STATUS']/text()  | Quick Validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level, ignoring batch level pages.  |
-| *//V[@n='STATUS']/text()  | Sum all statuses of all nodes in the batch  | 
+| *//V[@n='STATUS']/text()  | Sum all statuses of all nodes in a batch  | 
 
 ## Algebra
 ## Trigonometry
