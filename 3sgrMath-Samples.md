@@ -5,7 +5,7 @@ _**Note:**_ Operations below are only performed with page (aka batch) xml and ex
 ### Count
 Format: 
 ```
-ProcessFormula("\<_some_expression_\> **Count(</b>\<_xPath_\>)**") <br/>
+ProcessFormula("<some_expression> Count(<xPath)")
 ```
 Parameters: String variable formatted in accordance with xPath specification.
 Sample: ProcessFormula("**@B.TotalPages = Count("//B/D/P")**") <br/>
