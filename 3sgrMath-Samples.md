@@ -10,20 +10,13 @@ Parameters: String variable formatted in accordance with xPath specification.
 Sample: ProcessFormula("**@B.TotalPages = Count("//B/D/P")**") <br/>
 Counts elements of the runtime DCO. Use following \<xPath\> **Count**() parameters:<br/>
 
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-
-
-
 | Count Parameter  | Description |
 | ---------------- | ---------------- |
-| "*//P"  | Counts all pages in Batch (All levels)  |
-| "//B/D/P"  | Counts all pages in Batch (within documents)  |
-| "//B/D/P/V[@n='TYPE' and text()='Main_Page']"  | Counts all pages in Batch of type Main_Page  |
-| "//B/D/P/V[@n='STATUS' and text()='1']"  | Counts all pages in Batch with Status 1  |
-| "//B/D/P[V[@n='STATUS' and text()='1'] and V[@n='TYPE' and text() ='Main_Page']]"  | Counts all pages in Batch of type Main_Page and status 1  |
+| *//P  | Counts all pages in Batch (All levels)  |
+| //B/D/P  | Counts all pages in Batch (within documents)  |
+| //B/D/P/V[@n='TYPE' and text()='Main_Page']  | Counts all pages in Batch of type Main_Page  |
+| //B/D/P/V[@n='STATUS' and text()='1']  | Counts all pages in Batch with Status 1  |
+| //B/D/P[V[@n='STATUS' and text()='1'] and V[@n='TYPE' and text() ='Main_Page']]  | Counts all pages in Batch of type Main_Page and status 1  |
 ### Sum
 Format: __ProcessFormula("\<_some_expression_\> **Sum(**\<_xPath_\>**)**") <br/>
 Parameters: String variable formatted in accordance with xPath specification.
