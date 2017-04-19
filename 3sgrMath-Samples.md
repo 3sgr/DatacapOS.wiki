@@ -8,7 +8,15 @@ ProcessFormula("<some_expression> Count(<xPath)")
 ```
 Parameters: String variable formatted in accordance with xPath specification.
 Sample: ProcessFormula("**@B.TotalPages = Count("//B/D/P")**") <br/>
-Counts elements of the runtime DCO. Use following \<xPath\> **Count**() parameters:
+Counts elements of the runtime DCO. Use following \<xPath\> **Count**() parameters:<br/>
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+
+
 | Count Parameter  | Description |
 | ---------------- | ---------------- |
 | "*//P"  | Counts all pages in Batch (All levels)  |
