@@ -3,7 +3,10 @@ Please review the following xPath articles before using proceeding with this sec
 See [this](https://www.w3schools.com/xml/xpath_intro.asp) link for xPath intro and [this](http://stackoverflow.com/questions/7979705/how-to-use-sum-function-in-xpath) example for more details on how to use it. [Here](https://en.wikipedia.org/wiki/XPath) you can find overall xPath specification.<br/>
 _**Note:**_ Operations below are only performed with page (aka batch) xml and exclude pages.
 ### Count
-Format: __ProcessFormula("\<_some_expression_\> **Count(</b>\<_xPath_\>)**") <br/>
+Format: 
+```
+ProcessFormula("\<_some_expression_\> **Count(</b>\<_xPath_\>)**") <br/>
+```
 Parameters: String variable formatted in accordance with xPath specification.
 Sample: ProcessFormula("**@B.TotalPages = Count("//B/D/P")**") <br/>
 Counts elements of the runtime DCO. Use following \<xPath\> **Count**() parameters:
