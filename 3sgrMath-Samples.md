@@ -4,7 +4,6 @@ See [this](https://www.w3schools.com/xml/xpath_intro.asp) link for xPath intro a
 _**Note:**_ Operations below are only performed with page (aka batch) xml and exclude pages.
 ### Count
 ```
-Format:
 ProcessFormula("<some_expression> Count(<xPath)")
 Sample:
 ProcessFormula("@B.TotalPages = Count("//B/D/P")")
@@ -21,7 +20,6 @@ Counts elements of the runtime DCO. Use following \<xPath\> **Count**() paramete
 | //B/D/P[V[@n='STATUS' and text()='1'] and V[@n='TYPE' and text() ='Main_Page']]  | Counts all pages in Batch of type Main_Page and status 1  |
 ### Sum
 ```
-Format:
 ProcessFormula("<some_expression> Sum(<xPath>)") <br/>
 Sample:
 ProcessFormula("@B.BatchStatus = sum(//B/D/P/V[@n='STATUS']/text())")
