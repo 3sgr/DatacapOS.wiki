@@ -1,0 +1,1 @@
+This project includes bare minimum to run the ©IBM Datacap Custom Action Library **outside** of the Datacap environment
