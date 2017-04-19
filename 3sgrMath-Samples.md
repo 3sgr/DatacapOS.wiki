@@ -6,7 +6,7 @@ _**Note:**_ Operations below are only performed with page (aka batch) xml and ex
 ```
 ProcessFormula("<some_expression> Count(<xPath)")
 Sample:
-ProcessFormula("@B.TotalPages = Count("//B/D/P")")
+ProcessFormula("@B.TotalPages = Count("//B/D/P")") <- returns always True
 ```
 Parameters: String variable formatted in accordance with xPath specification.
 Counts elements of the runtime DCO. Use following \<xPath\> **Count**() parameters:<br/>
@@ -22,7 +22,7 @@ Counts elements of the runtime DCO. Use following \<xPath\> **Count**() paramete
 ```
 ProcessFormula("<some_expression> Sum(<xPath>)") <br/>
 Sample:
-ProcessFormula("0 == sum(//B/D/P/V[@n='STATUS']/text())")
+ProcessFormula("0 == sum(//B/D/P/V[@n='STATUS']/text())") // <- returns True or False
 ```
 Parameters: String variable formatted in accordance with xPath specification. <br/>
 
