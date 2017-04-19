@@ -3,8 +3,8 @@ Software is being actively developed. NO STABLE and/or WORKING version is availa
 # DatacapOS 
 Welcome to the DatacapOS  wiki!
 Below you can find descriptions of the libraries currently implemented within the DatacapOS respository.
-In DatacapOS, OS stands for Open Source ;)
-You are free to download, use or modify the code, but please keep the reference to the original author.
+In DatacapOS, "OS" stands for Open Source ;)
+You are free to download, use or modify this code, but please keep the reference to the original author.
 
 # 3sgrMath - Datacap mathematical formula processor
 The purpose of this project is to provide rich and easy access to mathematical operations by implementing ©IBM Datacap Custom Actions Library.
