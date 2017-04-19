@@ -4,10 +4,12 @@ See [this](https://www.w3schools.com/xml/xpath_intro.asp) link for xPath intro a
 _**Note:**_ Operations below are only performed with page (aka batch) xml and exclude pages.
 ### Count
 ```
+Format:
 ProcessFormula("<some_expression> Count(<xPath)")
+Sample:
+ProcessFormula("@B.TotalPages = Count("//B/D/P")")
 ```
 Parameters: String variable formatted in accordance with xPath specification.
-Sample: ProcessFormula("**@B.TotalPages = Count("//B/D/P")**") <br/>
 Counts elements of the runtime DCO. Use following \<xPath\> **Count**() parameters:<br/>
 
 | Count Parameter  | Description |
@@ -18,9 +20,13 @@ Counts elements of the runtime DCO. Use following \<xPath\> **Count**() paramete
 | //B/D/P/V[@n='STATUS' and text()='1']  | Counts all pages in Batch with Status 1  |
 | //B/D/P[V[@n='STATUS' and text()='1'] and V[@n='TYPE' and text() ='Main_Page']]  | Counts all pages in Batch of type Main_Page and status 1  |
 ### Sum
-Format: __ProcessFormula("\<_some_expression_\> **Sum(**\<_xPath_\>**)**") <br/>
-Parameters: String variable formatted in accordance with xPath specification.
-Sample: ProcessFormula("@B.BatchStatus = **sum(//B/D/P/V[@n='STATUS']/text())**") <br/>
+```
+Format:
+ProcessFormula("<some_expression> Sum(<xPath>)") <br/>
+Sample:
+ProcessFormula("@B.BatchStatus = sum(//B/D/P/V[@n='STATUS']/text())")
+```
+Parameters: String variable formatted in accordance with xPath specification. <br/>
 Use following \<xPath\> **Sum()** parameters: 
 * "//B/D/P/V[@n='STATUS']/text()" - Quick Validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level, ignoring batch level pages.
 * "*//V[@n='STATUS']/text()" - Sum all statuses of all nodes in the batch
