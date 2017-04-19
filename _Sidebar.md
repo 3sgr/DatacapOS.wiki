@@ -4,6 +4,7 @@
 
 # [3sgrMath](https://github.com/3sgr/DatacapOS/wiki/3sgrMath)
 ## [Overview](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-Data-Types-And-Functions)
+## [Diagrams](https://github.com/3sgr/DatacapOS/wiki/Component-Diagrams)
 ### [Data types](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-Data-Types-And-Functions#data-types)
 ### [Operations](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-Data-Types-And-Functions#operations)
 ### [Keywords](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-Data-Types-And-Functions#keywords)
