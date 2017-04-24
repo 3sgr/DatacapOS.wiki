@@ -47,3 +47,5 @@ Parameters: String variable formatted in accordance with xPath specification. <b
 
 ## Algebra
 ## Trigonometry
+## GUI XPath Tester
+You can find a good sample [here](https://code.msdn.microsoft.com/windowsdesktop/Testing-XPath-queries-in-af0cc1c8)
