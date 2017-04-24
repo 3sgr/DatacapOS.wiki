@@ -2,10 +2,9 @@
 Software is being actively developed. NO STABLE and/or WORKING version is available. Please check back <b> soon</b> !
 # DatacapOS 
 Welcome to the DatacapOS  wiki!
-Below you can find descriptions of the libraries currently implemented within the DatacapOS respository.
-In DatacapOS, "OS" stands for "Open Source" ;)
-You are free to download, use or modify this code, but please keep the reference to the original author.
-Contributions are extremely welcome. 
+Below you can find descriptions of projects currently implemented within **DatacapOS** respository.
+In Datacap**OS**, "**OS**" stands for "Open Source" ;)
+You are welcome to download, use or modify this code, but please keep the reference to the original source. And come back if you need an update or would like to contribute. Contributions are also very welcome and crucial to the success of this project. 
 Note: It is expected that you are familiar with © IBM Datacap product. This site is primarily for developers.
 
 # 3sgrMath - Datacap mathematical formula processor
