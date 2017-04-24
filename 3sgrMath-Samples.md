@@ -31,5 +31,19 @@ Parameters: String variable formatted in accordance with xPath specification. <b
 | //B/D/P/V[@n='STATUS']/text()  | Can be used as quick validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level(ignoring batch level pages).  |
 | *//V[@n='STATUS']/text()  | Sum all statuses of all nodes in a batch  | 
 
+### SumASCII
+```
+ProcessFormula("<some_expression> SumASCII(<xPath>)") <br/>
+Sample:
+ProcessFormula("@B.TotalInvoices = SumASCII("//B/D/P/F[@id='Invoice_Total']")) // <- returns sum of all InvoiceTotal Fields
+```
+Parameters: String variable formatted in accordance with xPath specification. <br/>
+
+| Sum Parameter  | Description |
+| ---------------- | ---------------- |
+| //B/D/P/F[@id='Invoice_Total']  | This Can be used to calculate total amount from all invoices in the current batch .  |
+| \<some_more_samples\>  | \<description\>  | 
+
+
 ## Algebra
 ## Trigonometry
