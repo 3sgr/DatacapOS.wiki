@@ -32,6 +32,7 @@ Parameters: String variable formatted in accordance with xPath specification. <b
 | .//V[@n='STATUS']/text()  | Sum all statuses of all nodes in a batch  | 
 
 ### SumASCII
+Function specifically designed to summarize values of all nodes of the same type. A good example could be sum of all line item totals in the invoice processing or sum of all different taxes on a bill, invoice or receipt.
 ```
 ProcessFormula("<some_expression> SumASCII(<xPath>)") <br/>
 Sample:
