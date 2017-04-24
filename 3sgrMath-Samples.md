@@ -48,4 +48,4 @@ Parameters: String variable formatted in accordance with xPath specification. <b
 ## Algebra
 ## Trigonometry
 ## GUI XPath Tester
-You can find a good sample [here](https://code.msdn.microsoft.com/windowsdesktop/Testing-XPath-queries-in-af0cc1c8) that also can be used to test all xPath expressions (including Sum and Count, but excluding Sum ASCII, as it is Datacap-specific)
+You can find a good sample [here](https://code.msdn.microsoft.com/windowsdesktop/Testing-XPath-queries-in-af0cc1c8) that also can be used to test all xPath expressions (including [Sum](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-Samples#sum) and [Count](https://github.com/3sgr/DatacapOS/wiki/3sgrMath-Samples#count), but excluding Sum ASCII, as it is Datacap-specific)
