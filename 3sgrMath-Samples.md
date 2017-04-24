@@ -13,7 +13,7 @@ Counts elements of the runtime DCO. Use following \<xPath\> **Count**() paramete
 
 | Count Parameter  | Description |
 | ---------------- | ---------------- |
-| *//P  | Counts all pages in Batch (All levels)  |
+| .//P  | Counts all pages in Batch (All levels)  |
 | //B/D/P  | Counts all pages in Batch (within documents)  |
 | //B/D/P/V[@n='TYPE' and text()='Main_Page']  | Counts all pages in Batch of type Main_Page  |
 | //B/D/P/V[@n='STATUS' and text()='1']  | Counts all pages in Batch with Status 1  |
@@ -29,7 +29,7 @@ Parameters: String variable formatted in accordance with xPath specification. <b
 | Sum Parameter  | Description |
 | ---------------- | ---------------- |
 | //B/D/P/V[@n='STATUS']/text()  | Can be used as quick validation test that returns false if Sum of all statuses IS NOT equals 0 for all pages on the document level(ignoring batch level pages).  |
-| *//V[@n='STATUS']/text()  | Sum all statuses of all nodes in a batch  | 
+| .//V[@n='STATUS']/text()  | Sum all statuses of all nodes in a batch  | 
 
 ### SumASCII
 ```
