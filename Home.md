@@ -7,7 +7,7 @@ In Datacap**OS**, "**OS**" stands for "Open Source" ;)
 You can download, use and/or modify this code, but please keep the reference to the original source. And come back if you need an update or would like to contribute. Contributions are very welcome and crucial part of this project. <br/>
 Note: It is expected that you are familiar with © IBM Datacap product. This site is primarily for developers.
 
-# 3sgrMath - Datacap mathematical formula processor
+# 3sgrMath - Datacap mathematical formula processor / DCO Navigator
 The purpose of this project is to provide rich and easy access to mathematical operations by implementing ©IBM Datacap Custom Actions Library.
 Learn more [here](https://github.com/3sgr/DatacapOS/wiki/3sgrMath#3sgrmath)
 
