@@ -8,7 +8,7 @@ You can download, use and/or modify this code, but please keep the reference to 
 Note: It is expected that you are familiar with © IBM Datacap product. This site is primarily for developers.
 
 # 3sgrMath - Datacap mathematical formula processor / DCO Navigator
-The purpose of this project is to provide rich and easy access to mathematical operations by implementing ©IBM Datacap Custom Actions Library.
+The purpose of this project is to provide rich and easy access to mathematical operations and DCO navigation using xPath by implementing ©IBM Datacap Custom Actions Library.
 Learn more [here](https://github.com/3sgr/DatacapOS/wiki/3sgrMath#3sgrmath)
 
 
